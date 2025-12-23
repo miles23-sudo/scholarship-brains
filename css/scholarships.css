@@ -1,0 +1,258 @@
+@keyframes animate-fade-in-down
+{
+   0% { transform: translate(0px,-100px) rotate(0deg) ; opacity: 0;  }
+   100% { transform: translate(0px,0px) rotate(0deg) ; opacity: 1;  }
+}
+@keyframes animate-fade-in-up
+{
+   0% { transform: translate(0px,100px) rotate(0deg) ; opacity: 0;  }
+   100% { transform: translate(0px,0px) rotate(0deg) ; opacity: 1;  }
+}
+h1, .h1
+{
+   font-family: Arial;
+   font-weight: bold;
+   font-size: 32px;
+   text-decoration: none;
+   color: #000000;
+   --color: #000000;
+   background-color: transparent;
+   margin: 0 0 0 0;
+   padding: 0 0 0 0;
+   display: inline;
+}
+h2, .h2
+{
+   font-family: Arial;
+   font-weight: bold;
+   font-size: 27px;
+   text-decoration: none;
+   color: #000000;
+   --color: #000000;
+   background-color: transparent;
+   margin: 0 0 0 0;
+   padding: 0 0 0 0;
+   display: inline;
+}
+h3, .h3
+{
+   font-family: Arial;
+   font-weight: bold;
+   font-size: 24px;
+   text-decoration: none;
+   color: #000000;
+   --color: #000000;
+   background-color: transparent;
+   margin: 0 0 0 0;
+   padding: 0 0 0 0;
+   display: inline;
+}
+h4, .h4
+{
+   font-family: Arial;
+   font-weight: bold;
+   font-size: 21px;
+   font-style: italic;
+   text-decoration: none;
+   color: #000000;
+   --color: #000000;
+   background-color: transparent;
+   margin: 0 0 0 0;
+   padding: 0 0 0 0;
+   display: inline;
+}
+h5, .h5
+{
+   font-family: Arial;
+   font-weight: bold;
+   font-size: 19px;
+   text-decoration: none;
+   color: #000000;
+   --color: #000000;
+   background-color: transparent;
+   margin: 0 0 0 0;
+   padding: 0 0 0 0;
+   display: inline;
+}
+h6, .h6
+{
+   font-family: Arial;
+   font-weight: bold;
+   font-size: 16px;
+   text-decoration: none;
+   color: #000000;
+   --color: #000000;
+   background-color: transparent;
+   margin: 0 0 0 0;
+   padding: 0 0 0 0;
+   display: inline;
+}
+.MyShadowText
+{
+   text-align: center;
+   line-height: 1.6;
+   text-decoration: none;
+   background-color: transparent;
+   text-shadow: 1px 1px 4px rgba(0,0,0,1.00);
+}
+.heads
+{
+   text-align: justify;
+   text-decoration: none;
+   color: #FFFFFF;
+   --color: #FFFFFF;
+   background-color: transparent;
+   text-shadow: 2px 2px 4px rgba(0,0,0,1.00);
+}
+.style12
+{
+   font-size: 29px;
+   text-decoration: none;
+   color: #800000;
+   --color: #800000;
+   background-color: transparent;
+   text-shadow: 2px 2px 4px rgba(0,0,0,1.00);
+   --color: #FFFFFF;
+}
+.style1
+{
+   text-align: justify;
+   text-decoration: none;
+   color: #800000;
+   --color: #800000;
+   background-color: transparent;
+   text-shadow: 2px 2px 4px rgba(0,0,0,1.00);
+   --color: #FFFFFF;
+}
+.style2
+{
+   text-align: center;
+   text-decoration: none;
+   background-color: transparent;
+   text-shadow: 2px 2px 4px rgba(0,0,0,1.00);
+   --color: #FFFFFF;
+}
+.style3
+{
+   text-align: justify;
+   text-decoration: none;
+   color: #800000;
+   --color: #800000;
+   background-color: transparent;
+   text-shadow: 2px 2px 4px rgba(0,0,0,1.00);
+}
+.text-center
+{
+   text-align: center;
+   line-height: 1.6;
+   text-decoration: none;
+   color: #F5F5F5;
+   --color: #F5F5F5;
+   background-color: transparent;
+   text-shadow: 1px 1px 2px rgba(0,0,0,1.00);
+   animation-name: animate-fade-in-down;
+   animation-duration: 500ms;
+   animation-delay: 0ms;
+   animation-timing-function: linear;
+   animation-iteration-count: 1;
+   animation-direction: normal;
+   animation-fill-mode: none;
+   --color: #F5F5F5;
+}
+.heads-black
+{
+   font-size: 17px;
+   text-align: center;
+   text-decoration: none;
+   color: #1A1A1A;
+   --color: #1A1A1A;
+   background-color: transparent;
+   text-shadow: 2px 2px 4px rgba(0,0,0,1.00);
+}
+.style4
+{
+   text-decoration: none;
+   background-color: rgba(220,220,220,0.41);
+   --background-color: rgba(220,220,220,0.41);
+   border: 25px solid transparent;
+   --border-color: #DCDCDC;
+   text-shadow: 2px 2px 4px rgba(0,0,0,1.00);
+}
+.style5
+{
+   font-family: Arial;
+   font-weight: bold;
+   font-size: 29px;
+   text-decoration: none;
+   color: #006400;
+   --color: #006400;
+   background-color: transparent;
+   text-shadow: 1px 0 2px rgba(0,0,0,1.00);
+   --color: #006400;
+}
+.margin-left-text
+{
+   text-decoration: none;
+   background-color: transparent;
+   margin-left: 50px;
+}
+.style6
+{
+   font-family: "Arial, sans-serif";
+   font-weight: bold;
+   letter-spacing: 2px;
+   text-decoration: none;
+   color: #D8A534;
+   --color: #D8A534;
+   background-color: #FFFFFF;
+   --background-color: rgba(255,255,255,1.00);
+   border-radius: 50px;
+   padding: 14px 14px 14px 14px;
+   align-items: center;
+   justify-content: center;
+   margin-left: 15px;
+   content: "»»";
+   height: 42px;
+   display: flex;
+   width: 42px;
+}
+.css
+{
+   text-decoration: none;
+   background-color: rgba(220,220,220,0.41);
+   --background-color: rgba(220,220,220,0.41);
+   border: 0 solid #000000;
+   --border-color: #000000;
+   padding: 25px 25px 25px 25px;
+   text-shadow: 2px 8px 6px rgba(0,0,0,0.20);
+   --border-color: #DCDCDC;
+   --background-color: rgba(220,220,220,0.41);
+}
+.for_button
+{
+   font-size: 20px;
+   text-decoration: none;
+   color: #FFFFFF;
+   --color: #FFFFFF;
+   background-color: #004A23;
+   --background-color: rgba(0,74,35,1.00);
+   border-radius: 10px;
+   cursor: Pointer;
+}
+.darktheme .for_button
+{
+   background-color: #004A23;
+   --background-color: rgba(0,74,35,1.00);
+}
+.for_reset
+{
+   font-size: 20px;
+   text-decoration: none;
+   color: #FFFFFF;
+   --color: #FFFFFF;
+   background-color: #800000;
+   --background-color: rgba(128,0,0,1.00);
+   border-radius: 10px;
+   cursor: Pointer;
+   --background-color: rgba(0,74,35,1.00);
+}
